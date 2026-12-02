@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventPilot | Plan Every Event</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./image/logo.png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="styles.css">
+
+    
+</head>
+
+<body class="bg-[#F8F7F4] text-[#272635]">
+
+    <!-- Navbar -->
+    <header class="navbar px-6 md:px-14 lg:px-20 bg-[#F8F7F4]">
+        <div class="navbar-start">
+            <a href="#" class="flex items-center gap-2">
+                <img src="./image/logo.png" alt="EventPilot Logo"
+                     class="w-9 h-9 object-contain">
+                <span class="text-lg font-bold tracking-tight">EventPilot</span>
+            </a>
+        </div>
+
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal gap-4 text-sm text-gray-500">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#events">For every event</a></li>
+            </ul>
+        </div>
+
+        <div class="navbar-end gap-3">
+            <a href="login.html"
+               class="btn btn-ghost btn-sm hidden sm:flex">
+                Log in
+            </a>
+
+            <a href="register.html"
+               class="btn btn-primary btn-sm bg-[#7563D9] border-[#7563D9] hover:bg-[#6352C5] text-white rounded-lg px-5">
+                Get started
+            </a>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="px-6 pt-14 md:pt-20 pb-12 text-center">
+
+        <div class="badge badge-soft badge-primary mb-5 bg-[#EEEAFC] text-[#7563D9] border-none px-4 py-3">
+            A little more organized. A lot less chaos.
+        </div>
+
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight max-w-3xl mx-auto">
+            Plan every event,<br>
+            <span class="text-[#7563D9]">without the chaos.</span>
+        </h1>
+
+        <p class="text-gray-500 text-sm md:text-base mt-6 max-w-xl mx-auto leading-relaxed">
+            Your budget, vendors, people, and plans, all in one place.
+            Bring your next big moment to life, together.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-3 mt-8">
+
+            <a href="register.html"
+               class="btn bg-[#7563D9] hover:bg-[#6352C5] text-white border-none rounded-xl px-7">
+                Get started - it's free
+            </a>
+
+            <a href="#features"
+               class="btn bg-white border border-gray-200 text-[#272635] hover:bg-gray-100 rounded-xl px-7">
+                Explore features
+            </a>
+
+        </div>
+
+        <p class="text-xs text-gray-400 mt-4">
+            No credit card needed &nbsp; · &nbsp; Built for events of every size
+        </p>
+
+
+        <!-- Dashboard Preview -->
+        <div class="max-w-5xl mx-auto mt-16">
+
+            <div class="bg-white border border-gray-200 rounded-2xl shadow-xl shadow-gray-200/60 overflow-hidden text-left">
+
+                <div class="flex min-h-[440px]">
+
+                    <!-- Preview Sidebar -->
+                    <aside class="hidden sm:block w-48 bg-[#FCFCFD] border-r border-gray-100 p-5">
+
+                        <div class="flex items-center gap-2 mb-8">
+                            <img src="./image/logo.png" alt=""
+                                 class="w-7 h-7 object-contain">
+                            <span class="font-bold text-sm">EventPilot</span>
+                        </div>
+
+                        <ul class="space-y-2 text-sm text-gray-500">
+                            <li class="bg-[#F0EDFC] text-[#7563D9] rounded-lg px-3 py-2 font-medium">
+                                Overview
+                            </li>
+                            <li class="px-3 py-2">My events</li>
+                            <li class="px-3 py-2">Budget</li>
+                            <li class="px-3 py-2">Vendors</li>
+                            <li class="px-3 py-2">Tasks & team</li>
+                            <li class="px-3 py-2">Guests</li>
+                            <li class="px-3 py-2">Timeline</li>
+                        </ul>
+
+                    </aside>
+
+
+                    <!-- Preview Content -->
+                    <div class="flex-1 p-5 md:p-8">
+
+                        <div class="flex justify-between items-center text-xs text-gray-400 mb-8">
+                            <span>My workspace</span>
+                            <span>Mahadi Hasan Fahim</span>
+                        </div>
+
+                        <div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+
+                            <div>
+                                <h2 class="text-xl font-bold">Good morning, Fahim</h2>
+                                <p class="text-xs text-gray-400 mt-1">
+                                    A clear plan for every unforgettable moment.
+                                </p>
+                            </div>
+
+                            <button class="btn btn-sm bg-[#7563D9] text-white border-none rounded-lg">
+                                + Create event
+                            </button>
+
+                        </div>
+
+
+                        <!-- Statistics -->
+                        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+
+                            <div class="border border-gray-200 rounded-xl p-4">
+                                <p class="text-xs text-gray-400">Upcoming events</p>
+                                <h3 class="text-xl font-bold mt-2">4 events</h3>
+                            </div>
+
+                            <div class="border border-gray-200 rounded-xl p-4 bg-[#F3F0FF]">
+                                <p class="text-xs text-gray-400">Total budget</p>
+                                <h3 class="text-xl font-bold mt-2">6,084,325৳</h3>
+                            </div>
+
+                            <div class="border border-gray-200 rounded-xl p-4">
+                                <p class="text-xs text-gray-400">Expenses</p>
+                                <h3 class="text-xl font-bold mt-2">3,556,507৳</h3>
+                            </div>
+
+                            <div class="border border-gray-200 rounded-xl p-4">
+                                <p class="text-xs text-gray-400">Pending tasks</p>
+                                <h3 class="text-xl font-bold mt-2">12 tasks</h3>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Preview Cards -->
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+
+                            <!-- Upcoming Event -->
+                            <div class="border border-gray-200 rounded-xl p-5">
+
+                                <h3 class="font-semibold text-sm mb-5">
+                                    Your next big moment
+                                </h3>
+
+                                <div class="flex gap-4 items-center">
+
+                                    <div class="bg-[#F0EDFC] text-[#7563D9] rounded-xl p-3 text-center min-w-16">
+                                        <p class="text-xs font-semibold">JUN</p>
+                                        <p class="text-xl font-bold">24</p>
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-semibold text-sm">
+                                            Digital Security & Innovation Forum 2027
+                                        </h4>
+                                        <p class="text-xs text-gray-400 mt-1">
+                                            Jun 24, 2027 · Radisson Blu Dhaka
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                                <div class="mt-6">
+                                    <div class="flex justify-between text-xs mb-2">
+                                        <span class="text-gray-400">Planning progress</span>
+                                        <span class="text-[#7563D9] font-semibold">69%</span>
+                                    </div>
+
+                                    <progress class="progress progress-primary w-full"
+                                            value="69" max="100"></progress>
+                                </div>
+
+                            </div>
+
+
+                            <!-- Budget Preview -->
+                            <div class="border border-gray-200 rounded-xl p-5">
+
+                                <h3 class="font-semibold text-sm mb-5">
+                                    Budget at a glance
+                                </h3>
+
+                                <div class="space-y-5">
+
+                                    <div class="flex items-center gap-4">
+                                        <span class="text-xs text-gray-400 w-16">Venue</span>
+                                        <progress class="progress progress-primary flex-1"
+                                                  value="75" max="100"></progress>
+                                    </div>
+
+                                    <div class="flex items-center gap-4">
+                                        <span class="text-xs text-gray-400 w-16">Catering</span>
+                                        <progress class="progress progress-primary flex-1"
+                                                  value="55" max="100"></progress>
+                                    </div>
+
+                                    <div class="flex items-center gap-4">
+                                        <span class="text-xs text-gray-400 w-16">Design</span>
+                                        <progress class="progress progress-primary flex-1"
+                                                  value="35" max="100"></progress>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-xs text-gray-400 mt-5">
+                One workspace. Every detail. A calmer way to plan.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+    <section id="features" class="bg-white py-24 px-6 md:px-14 lg:px-20">
+
+        <div class="max-w-6xl mx-auto">
+
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#7563D9]">
+                Less juggling. More celebrating.
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight">
+                All the moving parts. One clear picture.
+            </h2>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+
+                <!-- Budget -->
+                <div class="card bg-[#F8F7F4] border border-gray-100 rounded-2xl">
+                    <div class="card-body p-6">
+                        <p class="text-xs text-[#7563D9] font-semibold">01 / BUDGET</p>
+                        <h3 class="font-bold text-lg mt-3">Budgets you can trust</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2">
+                            Track every dollar, organize expenses, and spot overspending before it happens.
+                        </p>
+                        <a href="#" class="text-[#7563D9] text-sm font-medium mt-4">
+                            Explore feature →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Vendors -->
+                <div class="card bg-[#F8F7F4] border border-gray-100 rounded-2xl">
+                    <div class="card-body p-6">
+                        <p class="text-xs text-[#7563D9] font-semibold">02 / VENDORS</p>
+                        <h3 class="font-bold text-lg mt-3">The right vendors, together</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2">
+                            Discover great partners, request quotes, and compare proposals with confidence.
+                        </p>
+                        <a href="#" class="text-[#7563D9] text-sm font-medium mt-4">
+                            Explore feature →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tasks -->
+                <div class="card bg-[#F8F7F4] border border-gray-100 rounded-2xl">
+                    <div class="card-body p-6">
+                        <p class="text-xs text-[#7563D9] font-semibold">03 / TASKS</p>
+                        <h3 class="font-bold text-lg mt-3">Teamwork that flows</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2">
+                            Turn your plans into clear tasks with owners, deadlines, and a shared view.
+                        </p>
+                        <a href="#" class="text-[#7563D9] text-sm font-medium mt-4">
+                            Explore feature →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Guests -->
+                <div class="card bg-[#F8F7F4] border border-gray-100 rounded-2xl">
+                    <div class="card-body p-6">
+                        <p class="text-xs text-[#7563D9] font-semibold">04 / GUESTS</p>
+                        <h3 class="font-bold text-lg mt-3">Every guest accounted for</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2">
+                            Manage your guest list, track invitations, and keep every RSVP in one place.
+                        </p>
+                        <a href="#" class="text-[#7563D9] text-sm font-medium mt-4">
+                            Explore feature →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-24 px-6 md:px-14 lg:px-20">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                From idea to "we did it."
+            </h2>
+
+            <p class="text-gray-500 mt-3">
+                Great events begin with a simple plan.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-10 mt-16">
+
+                <div>
+                    <span class="text-3xl font-bold text-[#7563D9]">01</span>
+                    <h3 class="text-xl font-bold mt-5">Create your event</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mt-3">
+                        Set your event details, date, location, and budget to get started.
+                    </p>
+                </div>
+
+                <div>
+                    <span class="text-3xl font-bold text-[#7563D9]">02</span>
+                    <h3 class="text-xl font-bold mt-5">Bring your team together</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mt-3">
+                        Find vendors, assign tasks, manage guests, and organize every detail.
+                    </p>
+                </div>
+
+                <div>
+                    <span class="text-3xl font-bold text-[#7563D9]">03</span>
+                    <h3 class="text-xl font-bold mt-5">Make it happen</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mt-3">
+                        Track progress, stay on budget, and make your event happen.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-10 px-6 md:px-14 lg:px-20">
+
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-5">
+
+            <div class="flex items-center gap-2">
+                <img src="./image/logo.png" alt="EventPilot"
+                     class="w-8 h-8 object-contain">
+                <span class="font-bold">EventPilot</span>
+            </div>
+
+            <p class="text-sm text-gray-400">
+                Plan. Organize. Manage.
+            </p>
+
+            <p class="text-sm text-gray-400">
+                © 2026 EventPilot. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

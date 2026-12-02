@@ -1,0 +1,24 @@
+  body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+         .brand-panel {
+            background-color: #F0EDFC;
+        }
+
+        .primary-btn {
+            background-color: #7563D9;
+            transition: background-color 0.2s ease;
+        }
+
+        .primary-btn:hover {
+            background-color: #6352C5;
+        }
+
+        .form-input:focus {
+            outline: 2px solid #DCD5FC;
+            border-color: #7563D9;
+        }
